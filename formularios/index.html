@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário</title>
+</head>
+
+<body>
+    <form action="mensagem.html">
+
+        <fieldset>
+        <legend>Text Input</legend>
+
+            <p>
+            <label for="idtext">User:</label> 
+            <input type="text" name="" id="idtext" placeholder="Digite aqui...">
+            </p>
+
+            <p>
+            <label for="idpassword">Password:</label>
+            <input type="password" name="" id="idpassword" placeholder="*******">
+            </p>
+
+            <p>
+            <label for="idtextarea">Text Area:</label> <br>
+            <textarea name="" id="idtextarea" rows="2" cols="40"></textarea>
+            </p>
+
+        </fieldset>
+
+        <p></p>
+
+        <fieldset>
+        <legend>Selected Text</legend>
+
+            <p>
+            <label for="idCampus">Campus</label>
+            <select name="" id="idCampus">
+            <option value="rec" selected>Recife</option>
+            <option value="jab">Jaboatão</option>
+            <option value="car">Caruaru</option>
+            </select>
+            </p>
+
+            <p>
+            <label for="">Cursos:</label>
+            <input type="checkbox" name="" id="idcursoads"> ADS
+            <input type="checkbox" name="" id="idcursoipi"> IPI
+            </p>
+
+            <p>
+            <label>Turnos:</label>
+            <input type="radio" name="turno" id="idTurnoManha"><label for="idTurnoManha">Manhã</label>
+            <input type="radio" name="turno" id="idTurnoTarde"><label for="idTurnoTarde">Tarde</label>
+            <input type="radio" name="turno" id="idTurnoNoite"><label for="idTurnoNoite">Noite</label>
+            </p>
+
+        </fieldset>
+
+        <p></p>
+
+        <fieldset>
+        <legend>Buttons</legend>
+
+            <p>
+                <input type="reset" value="Reset">
+                <input type="submit" value="Submit">
+                <button onclick="alert('Cadastro Realizado com sucesso')">Cadastrar</button>
+                <button>
+                    <img src="https://img1.picmix.com/output/stamp/thumb/5/5/0/8/2748055_1ea69.gif" alt="princess">
+                </button>
+            </p>
+    </form>
+
+</body>
+</html>
